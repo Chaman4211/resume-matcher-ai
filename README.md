@@ -414,7 +414,7 @@ Future development will consider:
 
 ### Chaman Afzaal
 
-**Software Engineering Graduate | Aspiring Data Engineer | AI/ML Developer**
+**Software Engineering Graduate | Data Engineering | AI/ML Engineer**
 
 <a href="https://github.com/Chaman4211">
   <img src="https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white" />
