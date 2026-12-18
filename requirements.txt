@@ -1,0 +1,4 @@
+pandas==3.1.2
+pyarrow==26.0.1
+huggingface-hub==2.8.0
+pytest==9.2.0
