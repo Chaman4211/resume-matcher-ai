@@ -1,0 +1,288 @@
+{
+  "python": [
+    "python",
+    "python3",
+    "py"
+  ],
+  "scikit-learn": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+  ],
+  "pytorch": [
+    "pytorch",
+    "torch"
+  ],
+  "tensorflow": [
+    "tensorflow",
+    "tf"
+  ],
+  "keras": [
+    "keras"
+  ],
+  "numpy": [
+    "numpy"
+  ],
+  "pandas": [
+    "pandas"
+  ],
+  "opencv": [
+    "opencv",
+    "cv2"
+  ],
+  "huggingface": [
+    "huggingface",
+    "hugging face",
+    "hf transformers"
+  ],
+  "transformers": [
+    "transformers",
+    "huggingface transformers"
+  ],
+  "xgboost": [
+    "xgboost",
+    "xgb"
+  ],
+  "lightgbm": [
+    "lightgbm",
+    "light gbm"
+  ],
+  "matplotlib": [
+    "matplotlib",
+    "pyplot"
+  ],
+  "seaborn": [
+    "seaborn"
+  ],
+  "jupyter": [
+    "jupyter",
+    "jupyter notebook"
+  ],
+  "sql": [
+    "sql",
+    "structured query language"
+  ],
+  "postgresql": [
+    "postgresql",
+    "postgres",
+    "psql"
+  ],
+  "mysql": [
+    "mysql"
+  ],
+  "sqlite": [
+    "sqlite",
+    "sqlite3"
+  ],
+  "mongodb": [
+    "mongodb",
+    "mongo"
+  ],
+  "redis": [
+    "redis"
+  ],
+  "apache-spark": [
+    "apache spark",
+    "spark",
+    "pyspark"
+  ],
+  "hadoop": [
+    "hadoop"
+  ],
+  "apache-kafka": [
+    "apache kafka",
+    "kafka"
+  ],
+  "airflow": [
+    "airflow",
+    "apache airflow"
+  ],
+  "dbt": [
+    "dbt",
+    "data build tool"
+  ],
+  "snowflake": [
+    "snowflake"
+  ],
+  "databricks": [
+    "databricks"
+  ],
+  "bigquery": [
+    "bigquery",
+    "google bigquery"
+  ],
+  "elasticsearch": [
+    "elasticsearch",
+    "elastic search"
+  ],
+  "fastapi": [
+    "fastapi",
+    "fast api"
+  ],
+  "django": [
+    "django"
+  ],
+  "flask": [
+    "flask"
+  ],
+  "nodejs": [
+    "node.js",
+    "nodejs",
+    "node js"
+  ],
+  "express": [
+    "express",
+    "express.js",
+    "expressjs"
+  ],
+  "java": [
+    "java"
+  ],
+  "spring-boot": [
+    "spring boot",
+    "springboot"
+  ],
+  "dotnet": [
+    ".net",
+    "dotnet",
+    "dot net"
+  ],
+  "csharp": [
+    "c#",
+    "c sharp"
+  ],
+  "cpp": [
+    "c++",
+    "cpp"
+  ],
+  "golang": [
+    "golang",
+    "go programming",
+    "go language"
+  ],
+  "rust": [
+    "rust"
+  ],
+  "ruby": [
+    "ruby"
+  ],
+  "php": [
+    "php"
+  ],
+  "graphql": [
+    "graphql",
+    "graph ql"
+  ],
+  "rest-api": [
+    "rest api",
+    "restful api",
+    "rest"
+  ],
+  "grpc": [
+    "grpc",
+    "g-rpc"
+  ],
+  "react": [
+    "react",
+    "react.js",
+    "reactjs"
+  ],
+  "vue": [
+    "vue",
+    "vue.js",
+    "vue3",
+    "vuejs",
+    "vue 3"
+  ],
+  "angular": [
+    "angular",
+    "angularjs"
+  ],
+  "nextjs": [
+    "next.js",
+    "nextjs"
+  ],
+  "typescript": [
+    "typescript",
+    "ts"
+  ],
+  "javascript": [
+    "javascript",
+    "js",
+    "ecmascript"
+  ],
+  "html": [
+    "html",
+    "html5"
+  ],
+  "css": [
+    "css",
+    "css3"
+  ],
+  "tailwind-css": [
+    "tailwind css",
+    "tailwind"
+  ],
+  "bootstrap": [
+    "bootstrap"
+  ],
+  "sass": [
+    "sass",
+    "scss"
+  ],
+  "vite": [
+    "vite"
+  ],
+  "webpack": [
+    "webpack"
+  ],
+  "docker": [
+    "docker",
+    "containerization"
+  ],
+  "kubernetes": [
+    "kubernetes",
+    "k8s"
+  ],
+  "jenkins": [
+    "jenkins"
+  ],
+  "github-actions": [
+    "github actions"
+  ],
+  "gitlab-ci": [
+    "gitlab ci",
+    "gitlab pipelines"
+  ],
+  "terraform": [
+    "terraform"
+  ],
+  "ansible": [
+    "ansible"
+  ],
+  "aws": [
+    "aws",
+    "amazon web services"
+  ],
+  "azure": [
+    "azure",
+    "microsoft azure"
+  ],
+  "google-cloud": [
+    "google cloud",
+    "gcp"
+  ],
+  "linux": [
+    "linux"
+  ],
+  "git": [
+    "git",
+    "version control"
+  ],
+  "prometheus": [
+    "prometheus"
+  ],
+  "grafana": [
+    "grafana"
+  ]
+}

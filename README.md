@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 # Resume Matcher AI
 
@@ -112,6 +113,7 @@ data/synthetic/
 ```
 
 **Candidate attributes**
+
 - Candidate ID
 - City
 - Years of experience
@@ -119,6 +121,7 @@ data/synthetic/
 - Resume text
 
 **Job attributes**
+
 - Job ID
 - Job title
 - Required skills
@@ -126,6 +129,7 @@ data/synthetic/
 - Creation timestamp
 
 **Application attributes**
+
 - Candidate ID
 - Job ID
 - Application timestamp
@@ -191,6 +195,49 @@ The project is being developed in stages.
                   FastAPI API
 ```
 
+### Skill Taxonomy and Normalization
+
+The project includes a taxonomy-based skill extraction module that identifies skills in resume and job-description text and maps aliases to canonical skill names.
+
+**Current implementation:**
+
+- 74 canonical skills.
+- 138 skill aliases.
+- Coverage across Machine Learning, Data Engineering, Backend, Frontend, and DevOps.
+- Punctuation-aware matching for `C++`, `C#`, and `.NET`.
+- Longest-match-first handling for overlapping aliases.
+- Case-insensitive matching and duplicate handling.
+- Alphabetically sorted, unique canonical skill results.
+- Protection against common false positives such as `Go` inside `Google` and `R` inside `React`.
+
+**Example:**
+
+```python
+from matcher.taxonomy.normalizer import extract_skills
+
+result = extract_skills(
+    "Python, PyTorch, Docker, PostgreSQL and C++"
+)
+
+print(result["canonical_skills"])
+print(result["matched_aliases"])
+```
+
+**Example output:**
+
+```text
+['cpp', 'docker', 'postgresql', 'pytorch', 'python']
+['C++', 'Docker', 'PostgreSQL', 'PyTorch', 'Python']
+```
+
+The taxonomy is maintained in `data/taxonomy.json`.
+
+The extraction and normalization logic is implemented in:
+
+```text
+src/matcher/taxonomy/normalizer.py
+```
+
 ### Current Project Structure
 
 ```text
@@ -201,16 +248,17 @@ resume-matcher-ai/
 │       ├── __init__.py
 │       ├── dataset.py
 │       ├── data_gen.py
-│       ├── taxonomy/
-│       ├── ranking/
-│       ├── safety/
-│       └── api/
+│       └── taxonomy/
+│           ├── __init__.py
+│           └── normalizer.py
 │
 ├── tests/
 │   ├── test_dataset.py
-│   └── test_data_gen.py
+│   ├── test_data_gen.py
+│   └── test_normalizer.py
 │
 ├── data/
+│   ├── taxonomy.json
 │   ├── raw/
 │   ├── processed/
 │   └── synthetic/
@@ -226,7 +274,7 @@ resume-matcher-ai/
 └── README.md
 ```
 
-The future directories are planned extension points and will be populated as implementation progresses.
+The `raw`, `processed`, and `synthetic` directories contain local data files and are excluded from Git where configured. The taxonomy JSON file is version-controlled.
 
 ## Technology Stack
 
@@ -344,11 +392,23 @@ Current test coverage includes:
 | Relationships | Valid candidate/job references |
 | Timestamps | Six-month application date coverage |
 | JSONL output | Byte-identical repeated generation |
+| Skill taxonomy | Canonical skill and alias counts |
+| Alias matching | Case-insensitive and punctuation-aware matching |
+| Overlapping aliases | Longest matching alias takes priority |
+| False positives | Google, standalone Go, R inside React |
+| Duplicate handling | Unique canonical skills and matched aliases |
+| Input validation | Empty text and non-string input |
+
+**Current test result:**
+
+```text
+45 passed
+```
 
 Run the full suite:
 
 ```bash
-python -m pytest -v
+.venv/bin/python -m pytest -v
 ```
 
 ## Evaluation Strategy
@@ -369,8 +429,8 @@ The objective is to evaluate how well the system distinguishes different fit cat
 
 | Module | Development Focus | Status |
 |---|---|---|
-| Week 1 | Project setup and skill data plan | In progress |
-| Week 2 | SQL features and resume parsing | Planned |
+| Week 1 | Project setup and skill data plan | Completed |
+| Week 2 | SQL features and resume parsing | Completed |
 | Week 3 | Matching engine and FastAPI backend | Planned |
 | Week 4 | Fairness checks and safe AI advice | Planned |
 | Week 5 | Quality tests, red-teaming and documentation | Planned |
@@ -384,9 +444,11 @@ The objective is to evaluate how well the system distinguishes different fit cat
 - [x] Dataset validation and preprocessing
 - [x] Deterministic synthetic data generator
 - [x] Reproducibility tests
-- [ ] Resume skill extraction
-- [ ] Skill taxonomy and normalization
-- [ ] SQL-based feature engineering
+- [x] Resume skill extraction
+- [x] Skill taxonomy and normalization
+- [x] Punctuation-aware alias matching
+- [x] Normalizer edge-case tests
+- [x] SQL-based feature engineering
 - [ ] Hybrid matching algorithm
 - [ ] ML-based fit classification
 - [ ] Explainable matching scores
@@ -414,7 +476,7 @@ Future development will consider:
 
 ### Chaman Afzaal
 
-**Software Engineering Graduate | Data Engineering | AI/ML Engineer**
+**Software Engineering Graduate | Data Engineer | AI/ML**
 
 <a href="https://github.com/Chaman4211">
   <img src="https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white" />
