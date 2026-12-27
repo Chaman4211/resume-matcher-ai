@@ -130,3 +130,20 @@ def test_longest_overlapping_alias_takes_priority():
 def test_shorter_alias_is_kept_when_not_overlapping():
     result = extract_skills("Vue and Vue 3")
     assert result["matched_aliases"] == ["Vue", "Vue 3"]
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("redis.", ["redis"]),
+        ("git.", ["git"]),
+        ("redis, git.", ["git", "redis"]),
+        ("(docker)", ["docker"]),
+        ("rediscover", []),
+        ("gitlab", []),
+    ],
+)
+def test_skill_matching_handles_sentence_punctuation_without_partial_tokens(
+    text, expected
+):
+    result = extract_skills(text)
+    assert result["canonical_skills"] == expected

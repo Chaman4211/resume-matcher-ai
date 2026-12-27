@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "mandatory_skill_coverage": 0.55,
+    "preferred_skill_coverage": 0.2,
+    "text_similarity_cosine": 0.15,
+    "experience_alignment": 0.1
+  },
+  "guardrails": {
+    "minimum_mandatory_coverage": 0.5,
+    "maximum_score_below_minimum": 55.0
+  }
+}

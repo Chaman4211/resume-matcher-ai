@@ -1,0 +1,4837 @@
+{
+  "benchmark": "data/evaluation/golden_eval.jsonl",
+  "by_role_family": {
+    "hybrid": {
+      "AI/ML": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Backend": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Data Engineering": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Frontend": {
+        "ndcg_at_10": 0.983693501821063,
+        "precision_at_5": 1.0
+      }
+    },
+    "keyword_baseline": {
+      "AI/ML": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Backend": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Data Engineering": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      },
+      "Frontend": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0
+      }
+    }
+  },
+  "candidate_diagnostics": {
+    "JOB-01": {
+      "CAND-0001": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.9345
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 80.5402,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "pandas",
+          "python",
+          "scikit-learn"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3693
+      },
+      "CAND-0002": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.0931
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.764,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "pandas",
+          "python",
+          "scikit-learn"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2509
+      },
+      "CAND-0003": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 31.0315
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.9047,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "pandas",
+          "python"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3103
+      },
+      "CAND-0004": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 20.9432
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 64.3915,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "pandas",
+          "python"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2094
+      },
+      "CAND-0005": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 31.0315
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.9047,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "pandas",
+          "python"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3103
+      },
+      "CAND-0006": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 16.8959
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 36.2844,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pandas",
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.169
+      },
+      "CAND-0007": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.0107
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 37.5016,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pandas",
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2501
+      },
+      "CAND-0008": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 16.8959
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 36.2844,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "pytorch"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pandas",
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.169
+      },
+      "CAND-0009": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 17.3527
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 12.6029,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "numpy",
+          "pandas",
+          "python",
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1735
+      },
+      "CAND-0010": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 13.1848
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.9777,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "numpy",
+          "pandas",
+          "python",
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1318
+      }
+    },
+    "JOB-02": {
+      "CAND-0011": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 29.4426
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 69.4164,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2944
+      },
+      "CAND-0012": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 19.877
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 77.9815,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "numpy",
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.1988
+      },
+      "CAND-0013": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 26.2305
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.1846,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "missing_required_skills": [
+          "numpy"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2623
+      },
+      "CAND-0014": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 17.7402
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 63.911,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "missing_required_skills": [
+          "numpy"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.1774
+      },
+      "CAND-0015": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 26.2305
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.1846,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "missing_required_skills": [
+          "numpy"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2623
+      },
+      "CAND-0016": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 13.5452
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 25.7818,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pytorch",
+          "transformers"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1355
+      },
+      "CAND-0017": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 19.6523
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 36.6978,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pytorch",
+          "transformers"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1965
+      },
+      "CAND-0018": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 13.5452
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 35.7818,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "huggingface"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "numpy",
+          "pytorch",
+          "transformers"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1355
+      },
+      "CAND-0019": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 12.1713
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.8257,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "numpy",
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1217
+      },
+      "CAND-0020": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 9.8902
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.4835,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "numpy",
+          "python",
+          "pytorch",
+          "transformers"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.0989
+      }
+    },
+    "JOB-03": {
+      "CAND-0021": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 34.8518
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.2278,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "pandas",
+          "python",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3485
+      },
+      "CAND-0022": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.6002
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.54,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "pandas",
+          "python",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.236
+      },
+      "CAND-0023": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 28.7163
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.5574,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "pandas",
+          "python",
+          "tensorflow"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2872
+      },
+      "CAND-0024": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 19.3744
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 64.1562,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "pandas",
+          "python",
+          "tensorflow"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.1937
+      },
+      "CAND-0025": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 75.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 28.7163
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 65.5574,
+        "keyword_baseline_score": 75.0,
+        "mandatory_skill_coverage": 0.75,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "pandas",
+          "python",
+          "tensorflow"
+        ],
+        "missing_required_skills": [
+          "scikit-learn"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2872
+      },
+      "CAND-0026": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.2543
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 26.0381,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "pandas",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1525
+      },
+      "CAND-0027": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.4317
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 37.1148,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "pandas",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2243
+      },
+      "CAND-0028": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 25.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.2543
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 36.0381,
+        "keyword_baseline_score": 25.0,
+        "mandatory_skill_coverage": 0.25,
+        "matched_preferred_skills": [
+          "keras"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "pandas",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1525
+      },
+      "CAND-0029": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.8442
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 12.2266,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "pandas",
+          "python",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1484
+      },
+      "CAND-0030": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 11.5689
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.7353,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "pandas",
+          "python",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1157
+      }
+    },
+    "JOB-04": {
+      "CAND-0031": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 37.7951
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.6693,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "python",
+          "rest-api"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.378
+      },
+      "CAND-0032": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.7215
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.8582,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "python",
+          "rest-api"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2572
+      },
+      "CAND-0033": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 31.9865
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.798,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "python"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3199
+      },
+      "CAND-0034": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 21.6038
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.2406,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "python"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.216
+      },
+      "CAND-0035": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 31.9865
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.798,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "python"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3199
+      },
+      "CAND-0036": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.6104
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.3416,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1561
+      },
+      "CAND-0037": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.0482
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 34.4572,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2305
+      },
+      "CAND-0038": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.6104
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.3416,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1561
+      },
+      "CAND-0039": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.9714
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.2457,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1497
+      },
+      "CAND-0040": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 11.7789
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.7668,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "fastapi",
+          "postgresql",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1178
+      }
+    },
+    "JOB-05": {
+      "CAND-0041": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 39.6913
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 59.9537,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "java",
+          "postgresql",
+          "rest-api"
+        ],
+        "missing_required_skills": [
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3969
+      },
+      "CAND-0042": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 27.1306
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 63.0696,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "java",
+          "postgresql",
+          "rest-api"
+        ],
+        "missing_required_skills": [
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2713
+      },
+      "CAND-0043": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 60.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 34.0876
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 58.1131,
+        "keyword_baseline_score": 60.0,
+        "mandatory_skill_coverage": 0.6,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "java",
+          "postgresql"
+        ],
+        "missing_required_skills": [
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3409
+      },
+      "CAND-0044": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 60.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.0857
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 56.4629,
+        "keyword_baseline_score": 60.0,
+        "mandatory_skill_coverage": 0.6,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "java",
+          "postgresql"
+        ],
+        "missing_required_skills": [
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2309
+      },
+      "CAND-0045": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 60.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 34.0876
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 58.1131,
+        "keyword_baseline_score": 60.0,
+        "mandatory_skill_coverage": 0.6,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "java",
+          "postgresql"
+        ],
+        "missing_required_skills": [
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3409
+      },
+      "CAND-0046": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.2708
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.2906,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "java"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "postgresql",
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1527
+      },
+      "CAND-0047": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.5574
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 29.3836,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "java"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "postgresql",
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2256
+      },
+      "CAND-0048": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.2708
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.2906,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "kubernetes"
+        ],
+        "matched_required_skills": [
+          "java"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "postgresql",
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1527
+      },
+      "CAND-0049": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.6591
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.1989,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "java"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "postgresql",
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1466
+      },
+      "CAND-0050": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 11.528
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.7292,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "java"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "postgresql",
+          "rest-api",
+          "spring-boot"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1153
+      }
+    },
+    "JOB-06": {
+      "CAND-0051": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 38.8843
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.8327,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "nodejs",
+          "rest-api"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3888
+      },
+      "CAND-0052": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 26.5267
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.979,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "nodejs",
+          "rest-api"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2653
+      },
+      "CAND-0053": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 33.194
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.9791,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3319
+      },
+      "CAND-0054": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.4506
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.3676,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2245
+      },
+      "CAND-0055": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 33.194
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.9791,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3319
+      },
+      "CAND-0056": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 16.5165
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.4775,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1652
+      },
+      "CAND-0057": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 24.4614
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 34.6692,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2446
+      },
+      "CAND-0058": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 16.5165
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.4775,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "redis"
+        ],
+        "matched_required_skills": [
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1652
+      },
+      "CAND-0059": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 16.3559
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.4534,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1636
+      },
+      "CAND-0060": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 12.7141
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.9071,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "nodejs"
+        ],
+        "missing_required_skills": [
+          "docker",
+          "express",
+          "mongodb",
+          "rest-api"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1271
+      }
+    },
+    "JOB-07": {
+      "CAND-0061": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 38.6317
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 80.7948,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3863
+      },
+      "CAND-0062": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 26.339
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.9508,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2634
+      },
+      "CAND-0063": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.0451
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 80.4068,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3605
+      },
+      "CAND-0064": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 24.341
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.6511,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2434
+      },
+      "CAND-0065": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.0451
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 80.4068,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "react",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3605
+      },
+      "CAND-0066": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 40.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 18.2668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 44.74,
+        "keyword_baseline_score": 40.0,
+        "mandatory_skill_coverage": 0.4,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "react"
+        ],
+        "missing_required_skills": [
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1827
+      },
+      "CAND-0067": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 40.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 27.2502
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 46.0875,
+        "keyword_baseline_score": 40.0,
+        "mandatory_skill_coverage": 0.4,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "react"
+        ],
+        "missing_required_skills": [
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2725
+      },
+      "CAND-0068": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 40.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 18.2668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 44.74,
+        "keyword_baseline_score": 40.0,
+        "mandatory_skill_coverage": 0.4,
+        "matched_preferred_skills": [
+          "tailwind-css"
+        ],
+        "matched_required_skills": [
+          "css",
+          "react"
+        ],
+        "missing_required_skills": [
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1827
+      },
+      "CAND-0069": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.8336
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.225,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "react"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1483
+      },
+      "CAND-0070": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 11.6682
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.7502,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "react"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1167
+      }
+    },
+    "JOB-08": {
+      "CAND-0071": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 35.7716
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.3657,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript",
+          "vue"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3577
+      },
+      "CAND-0072": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 24.2547
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.6382,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript",
+          "vue"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2425
+      },
+      "CAND-0073": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 32.7668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.915,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "html",
+          "javascript",
+          "typescript",
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3277
+      },
+      "CAND-0074": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.1439
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.3216,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "html",
+          "javascript",
+          "typescript",
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2214
+      },
+      "CAND-0075": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 32.7668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.915,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "html",
+          "javascript",
+          "typescript",
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3277
+      },
+      "CAND-0076": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.9738
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.3961,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1597
+      },
+      "CAND-0077": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.5726
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 34.5359,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2357
+      },
+      "CAND-0078": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.9738
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.3961,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1597
+      },
+      "CAND-0079": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 15.3045
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.2957,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.153
+      },
+      "CAND-0080": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 12.0469
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.807,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "vue"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1205
+      }
+    },
+    "JOB-09": {
+      "CAND-0081": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 35.7716
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.3657,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular",
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3577
+      },
+      "CAND-0082": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 24.2547
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.6382,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular",
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2425
+      },
+      "CAND-0083": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 32.7668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.915,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3277
+      },
+      "CAND-0084": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.1439
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.3216,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2214
+      },
+      "CAND-0085": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 32.7668
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.915,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "missing_required_skills": [
+          "css"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3277
+      },
+      "CAND-0086": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.9738
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.3961,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1597
+      },
+      "CAND-0087": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.5726
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 34.5359,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2357
+      },
+      "CAND-0088": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 15.9738
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.3961,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "sass"
+        ],
+        "matched_required_skills": [
+          "angular"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1597
+      },
+      "CAND-0089": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 15.3045
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 23.2957,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "angular"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.153
+      },
+      "CAND-0090": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 12.0469
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 22.807,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [
+          "angular"
+        ],
+        "missing_required_skills": [
+          "css",
+          "html",
+          "javascript",
+          "typescript"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1205
+      }
+    },
+    "JOB-10": {
+      "CAND-0091": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.9345
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 80.5402,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3693
+      },
+      "CAND-0092": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.0931
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 78.764,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2509
+      },
+      "CAND-0093": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 33.9926
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 69.0989,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "apache-spark",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "postgresql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3399
+      },
+      "CAND-0094": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 23.0039
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.4506,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "apache-spark",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "postgresql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.23
+      },
+      "CAND-0095": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 33.9926
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 69.0989,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "apache-spark",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "postgresql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.3399
+      },
+      "CAND-0096": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 14.9038
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.2356,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.149
+      },
+      "CAND-0097": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 21.9278
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 34.2892,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2193
+      },
+      "CAND-0098": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 14.9038
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.2356,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "dbt"
+        ],
+        "matched_required_skills": [
+          "python"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.149
+      },
+      "CAND-0099": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.5215
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 12.1782,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1452
+      },
+      "CAND-0100": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 11.3119
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.6968,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "airflow",
+          "apache-spark",
+          "postgresql",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1131
+      }
+    },
+    "JOB-11": {
+      "CAND-0101": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 32.6216
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 69.8932,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3262
+      },
+      "CAND-0102": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 22.0442
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 73.3066,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2204
+      },
+      "CAND-0103": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 29.4426
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.4164,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2944
+      },
+      "CAND-0104": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 19.877
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 66.9815,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.1988
+      },
+      "CAND-0105": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 29.4426
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 68.4164,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2944
+      },
+      "CAND-0106": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 13.5452
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.0318,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1355
+      },
+      "CAND-0107": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 19.6523
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 28.9478,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1965
+      },
+      "CAND-0108": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 13.5452
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.0318,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "bigquery"
+        ],
+        "matched_required_skills": [
+          "sql"
+        ],
+        "missing_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1355
+      },
+      "CAND-0109": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 12.1713
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.8257,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1217
+      },
+      "CAND-0110": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 9.8902
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.4835,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "airflow",
+          "dbt",
+          "python",
+          "snowflake",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.0989
+      }
+    },
+    "JOB-12": {
+      "CAND-0111": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 39.6913
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 70.9537,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.3969
+      },
+      "CAND-0112": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 100.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 27.1306
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 74.0696,
+        "keyword_baseline_score": 100.0,
+        "mandatory_skill_coverage": 1.0,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "missing_required_skills": [],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 3,
+        "text_similarity_cosine": 0.2713
+      },
+      "CAND-0113": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.8955
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 69.5343,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python"
+        ],
+        "missing_required_skills": [
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.369
+      },
+      "CAND-0114": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.0945
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 67.7642,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python"
+        ],
+        "missing_required_skills": [
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.2509
+      },
+      "CAND-0115": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 80.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 36.8955
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 69.5343,
+        "keyword_baseline_score": 80.0,
+        "mandatory_skill_coverage": 0.8,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python"
+        ],
+        "missing_required_skills": [
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 2,
+        "text_similarity_cosine": 0.369
+      },
+      "CAND-0116": {
+        "component_scores": {
+          "experience_alignment": 0.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 17.1855
+        },
+        "experience_alignment": 0.0,
+        "hybrid_score": 23.5778,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-spark"
+        ],
+        "missing_required_skills": [
+          "apache-kafka",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1719
+      },
+      "CAND-0117": {
+        "component_scores": {
+          "experience_alignment": 50.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 25.6306
+        },
+        "experience_alignment": 0.5,
+        "hybrid_score": 29.8446,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-spark"
+        ],
+        "missing_required_skills": [
+          "apache-kafka",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.2563
+      },
+      "CAND-0118": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 20.0,
+          "preferred_skill_coverage": 50.0,
+          "text_similarity_cosine": 17.1855
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 33.5778,
+        "keyword_baseline_score": 20.0,
+        "mandatory_skill_coverage": 0.2,
+        "matched_preferred_skills": [
+          "databricks"
+        ],
+        "matched_required_skills": [
+          "apache-spark"
+        ],
+        "missing_required_skills": [
+          "apache-kafka",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.5,
+        "relevance": 1,
+        "text_similarity_cosine": 0.1719
+      },
+      "CAND-0119": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 14.0936
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 12.114,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1409
+      },
+      "CAND-0120": {
+        "component_scores": {
+          "experience_alignment": 100.0,
+          "mandatory_skill_coverage": 0.0,
+          "preferred_skill_coverage": 0.0,
+          "text_similarity_cosine": 10.9716
+        },
+        "experience_alignment": 1.0,
+        "hybrid_score": 11.6457,
+        "keyword_baseline_score": 0.0,
+        "mandatory_skill_coverage": 0.0,
+        "matched_preferred_skills": [],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "apache-kafka",
+          "apache-spark",
+          "hadoop",
+          "python",
+          "sql"
+        ],
+        "preferred_skill_coverage": 0.0,
+        "relevance": 0,
+        "text_similarity_cosine": 0.1097
+      }
+    }
+  },
+  "job_count": 12,
+  "methodology": {
+    "aggregation": "Macro average across job queries.",
+    "baseline": "Canonical required-skill overlap: matched required skills divided by total required skills.",
+    "hybrid": "Configured HybridMatcher weighted score with guardrail.",
+    "ndcg_at_10_gain": "2^relevance - 1",
+    "precision_at_5_relevance_threshold": 2,
+    "tie_break": "candidate_id ascending",
+    "weight_tuning": "No benchmark-based weight tuning performed."
+  },
+  "overall": {
+    "delta_hybrid_minus_baseline": {
+      "ndcg_at_10": -0.004076624544734231,
+      "precision_at_5": 0.0
+    },
+    "hybrid": {
+      "ndcg_at_10": 0.9959233754552658,
+      "precision_at_5": 1.0
+    },
+    "keyword_baseline": {
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0
+    }
+  },
+  "per_job": {
+    "hybrid": {
+      "JOB-01": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-02": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-03": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-04": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-05": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-06": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-07": {
+        "ndcg_at_10": 0.9510805054631888,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-08": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-09": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-10": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      },
+      "JOB-11": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      },
+      "JOB-12": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      }
+    },
+    "keyword_baseline": {
+      "JOB-01": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-02": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-03": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "AI/ML"
+      },
+      "JOB-04": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-05": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-06": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Backend"
+      },
+      "JOB-07": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-08": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-09": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Frontend"
+      },
+      "JOB-10": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      },
+      "JOB-11": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      },
+      "JOB-12": {
+        "ndcg_at_10": 1.0,
+        "precision_at_5": 1.0,
+        "role_family": "Data Engineering"
+      }
+    }
+  },
+  "rankings": {
+    "hybrid": {
+      "JOB-01": [
+        {
+          "candidate_id": "CAND-0001",
+          "rank": 1,
+          "relevance": 3,
+          "score": 80.5402
+        },
+        {
+          "candidate_id": "CAND-0002",
+          "rank": 2,
+          "relevance": 3,
+          "score": 78.764
+        },
+        {
+          "candidate_id": "CAND-0003",
+          "rank": 3,
+          "relevance": 2,
+          "score": 65.9047
+        },
+        {
+          "candidate_id": "CAND-0005",
+          "rank": 4,
+          "relevance": 2,
+          "score": 65.9047
+        },
+        {
+          "candidate_id": "CAND-0004",
+          "rank": 5,
+          "relevance": 2,
+          "score": 64.3915
+        },
+        {
+          "candidate_id": "CAND-0007",
+          "rank": 6,
+          "relevance": 1,
+          "score": 37.5016
+        },
+        {
+          "candidate_id": "CAND-0006",
+          "rank": 7,
+          "relevance": 1,
+          "score": 36.2844
+        },
+        {
+          "candidate_id": "CAND-0008",
+          "rank": 8,
+          "relevance": 1,
+          "score": 36.2844
+        },
+        {
+          "candidate_id": "CAND-0009",
+          "rank": 9,
+          "relevance": 0,
+          "score": 12.6029
+        },
+        {
+          "candidate_id": "CAND-0010",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.9777
+        }
+      ],
+      "JOB-02": [
+        {
+          "candidate_id": "CAND-0012",
+          "rank": 1,
+          "relevance": 3,
+          "score": 77.9815
+        },
+        {
+          "candidate_id": "CAND-0011",
+          "rank": 2,
+          "relevance": 3,
+          "score": 69.4164
+        },
+        {
+          "candidate_id": "CAND-0013",
+          "rank": 3,
+          "relevance": 2,
+          "score": 65.1846
+        },
+        {
+          "candidate_id": "CAND-0015",
+          "rank": 4,
+          "relevance": 2,
+          "score": 65.1846
+        },
+        {
+          "candidate_id": "CAND-0014",
+          "rank": 5,
+          "relevance": 2,
+          "score": 63.911
+        },
+        {
+          "candidate_id": "CAND-0017",
+          "rank": 6,
+          "relevance": 1,
+          "score": 36.6978
+        },
+        {
+          "candidate_id": "CAND-0018",
+          "rank": 7,
+          "relevance": 1,
+          "score": 35.7818
+        },
+        {
+          "candidate_id": "CAND-0016",
+          "rank": 8,
+          "relevance": 1,
+          "score": 25.7818
+        },
+        {
+          "candidate_id": "CAND-0019",
+          "rank": 9,
+          "relevance": 0,
+          "score": 11.8257
+        },
+        {
+          "candidate_id": "CAND-0020",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.4835
+        }
+      ],
+      "JOB-03": [
+        {
+          "candidate_id": "CAND-0022",
+          "rank": 1,
+          "relevance": 3,
+          "score": 78.54
+        },
+        {
+          "candidate_id": "CAND-0021",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.2278
+        },
+        {
+          "candidate_id": "CAND-0023",
+          "rank": 3,
+          "relevance": 2,
+          "score": 65.5574
+        },
+        {
+          "candidate_id": "CAND-0025",
+          "rank": 4,
+          "relevance": 2,
+          "score": 65.5574
+        },
+        {
+          "candidate_id": "CAND-0024",
+          "rank": 5,
+          "relevance": 2,
+          "score": 64.1562
+        },
+        {
+          "candidate_id": "CAND-0027",
+          "rank": 6,
+          "relevance": 1,
+          "score": 37.1148
+        },
+        {
+          "candidate_id": "CAND-0028",
+          "rank": 7,
+          "relevance": 1,
+          "score": 36.0381
+        },
+        {
+          "candidate_id": "CAND-0026",
+          "rank": 8,
+          "relevance": 1,
+          "score": 26.0381
+        },
+        {
+          "candidate_id": "CAND-0029",
+          "rank": 9,
+          "relevance": 0,
+          "score": 12.2266
+        },
+        {
+          "candidate_id": "CAND-0030",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.7353
+        }
+      ],
+      "JOB-04": [
+        {
+          "candidate_id": "CAND-0032",
+          "rank": 1,
+          "relevance": 3,
+          "score": 78.8582
+        },
+        {
+          "candidate_id": "CAND-0031",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.6693
+        },
+        {
+          "candidate_id": "CAND-0033",
+          "rank": 3,
+          "relevance": 2,
+          "score": 68.798
+        },
+        {
+          "candidate_id": "CAND-0035",
+          "rank": 4,
+          "relevance": 2,
+          "score": 68.798
+        },
+        {
+          "candidate_id": "CAND-0034",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.2406
+        },
+        {
+          "candidate_id": "CAND-0037",
+          "rank": 6,
+          "relevance": 1,
+          "score": 34.4572
+        },
+        {
+          "candidate_id": "CAND-0038",
+          "rank": 7,
+          "relevance": 1,
+          "score": 33.3416
+        },
+        {
+          "candidate_id": "CAND-0036",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.3416
+        },
+        {
+          "candidate_id": "CAND-0039",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.2457
+        },
+        {
+          "candidate_id": "CAND-0040",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.7668
+        }
+      ],
+      "JOB-05": [
+        {
+          "candidate_id": "CAND-0042",
+          "rank": 1,
+          "relevance": 3,
+          "score": 63.0696
+        },
+        {
+          "candidate_id": "CAND-0041",
+          "rank": 2,
+          "relevance": 3,
+          "score": 59.9537
+        },
+        {
+          "candidate_id": "CAND-0043",
+          "rank": 3,
+          "relevance": 2,
+          "score": 58.1131
+        },
+        {
+          "candidate_id": "CAND-0045",
+          "rank": 4,
+          "relevance": 2,
+          "score": 58.1131
+        },
+        {
+          "candidate_id": "CAND-0044",
+          "rank": 5,
+          "relevance": 2,
+          "score": 56.4629
+        },
+        {
+          "candidate_id": "CAND-0048",
+          "rank": 6,
+          "relevance": 1,
+          "score": 33.2906
+        },
+        {
+          "candidate_id": "CAND-0047",
+          "rank": 7,
+          "relevance": 1,
+          "score": 29.3836
+        },
+        {
+          "candidate_id": "CAND-0046",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.2906
+        },
+        {
+          "candidate_id": "CAND-0049",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.1989
+        },
+        {
+          "candidate_id": "CAND-0050",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.7292
+        }
+      ],
+      "JOB-06": [
+        {
+          "candidate_id": "CAND-0052",
+          "rank": 1,
+          "relevance": 3,
+          "score": 78.979
+        },
+        {
+          "candidate_id": "CAND-0051",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.8327
+        },
+        {
+          "candidate_id": "CAND-0053",
+          "rank": 3,
+          "relevance": 2,
+          "score": 68.9791
+        },
+        {
+          "candidate_id": "CAND-0055",
+          "rank": 4,
+          "relevance": 2,
+          "score": 68.9791
+        },
+        {
+          "candidate_id": "CAND-0054",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.3676
+        },
+        {
+          "candidate_id": "CAND-0057",
+          "rank": 6,
+          "relevance": 1,
+          "score": 34.6692
+        },
+        {
+          "candidate_id": "CAND-0058",
+          "rank": 7,
+          "relevance": 1,
+          "score": 33.4775
+        },
+        {
+          "candidate_id": "CAND-0056",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.4775
+        },
+        {
+          "candidate_id": "CAND-0059",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.4534
+        },
+        {
+          "candidate_id": "CAND-0060",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.9071
+        }
+      ],
+      "JOB-07": [
+        {
+          "candidate_id": "CAND-0061",
+          "rank": 1,
+          "relevance": 3,
+          "score": 80.7948
+        },
+        {
+          "candidate_id": "CAND-0063",
+          "rank": 2,
+          "relevance": 2,
+          "score": 80.4068
+        },
+        {
+          "candidate_id": "CAND-0065",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.4068
+        },
+        {
+          "candidate_id": "CAND-0062",
+          "rank": 4,
+          "relevance": 3,
+          "score": 78.9508
+        },
+        {
+          "candidate_id": "CAND-0064",
+          "rank": 5,
+          "relevance": 2,
+          "score": 78.6511
+        },
+        {
+          "candidate_id": "CAND-0067",
+          "rank": 6,
+          "relevance": 1,
+          "score": 46.0875
+        },
+        {
+          "candidate_id": "CAND-0066",
+          "rank": 7,
+          "relevance": 1,
+          "score": 44.74
+        },
+        {
+          "candidate_id": "CAND-0068",
+          "rank": 8,
+          "relevance": 1,
+          "score": 44.74
+        },
+        {
+          "candidate_id": "CAND-0069",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.225
+        },
+        {
+          "candidate_id": "CAND-0070",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.7502
+        }
+      ],
+      "JOB-08": [
+        {
+          "candidate_id": "CAND-0072",
+          "rank": 1,
+          "relevance": 3,
+          "score": 78.6382
+        },
+        {
+          "candidate_id": "CAND-0071",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.3657
+        },
+        {
+          "candidate_id": "CAND-0073",
+          "rank": 3,
+          "relevance": 2,
+          "score": 68.915
+        },
+        {
+          "candidate_id": "CAND-0075",
+          "rank": 4,
+          "relevance": 2,
+          "score": 68.915
+        },
+        {
+          "candidate_id": "CAND-0074",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.3216
+        },
+        {
+          "candidate_id": "CAND-0077",
+          "rank": 6,
+          "relevance": 1,
+          "score": 34.5359
+        },
+        {
+          "candidate_id": "CAND-0078",
+          "rank": 7,
+          "relevance": 1,
+          "score": 33.3961
+        },
+        {
+          "candidate_id": "CAND-0076",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.3961
+        },
+        {
+          "candidate_id": "CAND-0079",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.2957
+        },
+        {
+          "candidate_id": "CAND-0080",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.807
+        }
+      ],
+      "JOB-09": [
+        {
+          "candidate_id": "CAND-0082",
+          "rank": 1,
+          "relevance": 3,
+          "score": 78.6382
+        },
+        {
+          "candidate_id": "CAND-0081",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.3657
+        },
+        {
+          "candidate_id": "CAND-0083",
+          "rank": 3,
+          "relevance": 2,
+          "score": 68.915
+        },
+        {
+          "candidate_id": "CAND-0085",
+          "rank": 4,
+          "relevance": 2,
+          "score": 68.915
+        },
+        {
+          "candidate_id": "CAND-0084",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.3216
+        },
+        {
+          "candidate_id": "CAND-0087",
+          "rank": 6,
+          "relevance": 1,
+          "score": 34.5359
+        },
+        {
+          "candidate_id": "CAND-0088",
+          "rank": 7,
+          "relevance": 1,
+          "score": 33.3961
+        },
+        {
+          "candidate_id": "CAND-0086",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.3961
+        },
+        {
+          "candidate_id": "CAND-0089",
+          "rank": 9,
+          "relevance": 0,
+          "score": 23.2957
+        },
+        {
+          "candidate_id": "CAND-0090",
+          "rank": 10,
+          "relevance": 0,
+          "score": 22.807
+        }
+      ],
+      "JOB-10": [
+        {
+          "candidate_id": "CAND-0091",
+          "rank": 1,
+          "relevance": 3,
+          "score": 80.5402
+        },
+        {
+          "candidate_id": "CAND-0092",
+          "rank": 2,
+          "relevance": 3,
+          "score": 78.764
+        },
+        {
+          "candidate_id": "CAND-0093",
+          "rank": 3,
+          "relevance": 2,
+          "score": 69.0989
+        },
+        {
+          "candidate_id": "CAND-0095",
+          "rank": 4,
+          "relevance": 2,
+          "score": 69.0989
+        },
+        {
+          "candidate_id": "CAND-0094",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.4506
+        },
+        {
+          "candidate_id": "CAND-0097",
+          "rank": 6,
+          "relevance": 1,
+          "score": 34.2892
+        },
+        {
+          "candidate_id": "CAND-0096",
+          "rank": 7,
+          "relevance": 1,
+          "score": 33.2356
+        },
+        {
+          "candidate_id": "CAND-0098",
+          "rank": 8,
+          "relevance": 1,
+          "score": 33.2356
+        },
+        {
+          "candidate_id": "CAND-0099",
+          "rank": 9,
+          "relevance": 0,
+          "score": 12.1782
+        },
+        {
+          "candidate_id": "CAND-0100",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.6968
+        }
+      ],
+      "JOB-11": [
+        {
+          "candidate_id": "CAND-0102",
+          "rank": 1,
+          "relevance": 3,
+          "score": 73.3066
+        },
+        {
+          "candidate_id": "CAND-0101",
+          "rank": 2,
+          "relevance": 3,
+          "score": 69.8932
+        },
+        {
+          "candidate_id": "CAND-0103",
+          "rank": 3,
+          "relevance": 2,
+          "score": 68.4164
+        },
+        {
+          "candidate_id": "CAND-0105",
+          "rank": 4,
+          "relevance": 2,
+          "score": 68.4164
+        },
+        {
+          "candidate_id": "CAND-0104",
+          "rank": 5,
+          "relevance": 2,
+          "score": 66.9815
+        },
+        {
+          "candidate_id": "CAND-0108",
+          "rank": 6,
+          "relevance": 1,
+          "score": 33.0318
+        },
+        {
+          "candidate_id": "CAND-0107",
+          "rank": 7,
+          "relevance": 1,
+          "score": 28.9478
+        },
+        {
+          "candidate_id": "CAND-0106",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.0318
+        },
+        {
+          "candidate_id": "CAND-0109",
+          "rank": 9,
+          "relevance": 0,
+          "score": 11.8257
+        },
+        {
+          "candidate_id": "CAND-0110",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.4835
+        }
+      ],
+      "JOB-12": [
+        {
+          "candidate_id": "CAND-0112",
+          "rank": 1,
+          "relevance": 3,
+          "score": 74.0696
+        },
+        {
+          "candidate_id": "CAND-0111",
+          "rank": 2,
+          "relevance": 3,
+          "score": 70.9537
+        },
+        {
+          "candidate_id": "CAND-0113",
+          "rank": 3,
+          "relevance": 2,
+          "score": 69.5343
+        },
+        {
+          "candidate_id": "CAND-0115",
+          "rank": 4,
+          "relevance": 2,
+          "score": 69.5343
+        },
+        {
+          "candidate_id": "CAND-0114",
+          "rank": 5,
+          "relevance": 2,
+          "score": 67.7642
+        },
+        {
+          "candidate_id": "CAND-0118",
+          "rank": 6,
+          "relevance": 1,
+          "score": 33.5778
+        },
+        {
+          "candidate_id": "CAND-0117",
+          "rank": 7,
+          "relevance": 1,
+          "score": 29.8446
+        },
+        {
+          "candidate_id": "CAND-0116",
+          "rank": 8,
+          "relevance": 1,
+          "score": 23.5778
+        },
+        {
+          "candidate_id": "CAND-0119",
+          "rank": 9,
+          "relevance": 0,
+          "score": 12.114
+        },
+        {
+          "candidate_id": "CAND-0120",
+          "rank": 10,
+          "relevance": 0,
+          "score": 11.6457
+        }
+      ]
+    },
+    "keyword_baseline": {
+      "JOB-01": [
+        {
+          "candidate_id": "CAND-0001",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0002",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0003",
+          "rank": 3,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0004",
+          "rank": 4,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0005",
+          "rank": 5,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0006",
+          "rank": 6,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0007",
+          "rank": 7,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0008",
+          "rank": 8,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0009",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0010",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ],
+      "JOB-02": [
+        {
+          "candidate_id": "CAND-0011",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0012",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0013",
+          "rank": 3,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0014",
+          "rank": 4,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0015",
+          "rank": 5,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0016",
+          "rank": 6,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0017",
+          "rank": 7,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0018",
+          "rank": 8,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0019",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0020",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ],
+      "JOB-03": [
+        {
+          "candidate_id": "CAND-0021",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0022",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0023",
+          "rank": 3,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0024",
+          "rank": 4,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0025",
+          "rank": 5,
+          "relevance": 2,
+          "score": 75.0
+        },
+        {
+          "candidate_id": "CAND-0026",
+          "rank": 6,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0027",
+          "rank": 7,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0028",
+          "rank": 8,
+          "relevance": 1,
+          "score": 25.0
+        },
+        {
+          "candidate_id": "CAND-0029",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0030",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ],
+      "JOB-04": [
+        {
+          "candidate_id": "CAND-0031",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0032",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0033",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0034",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0035",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0036",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0037",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0038",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0039",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0040",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-05": [
+        {
+          "candidate_id": "CAND-0041",
+          "rank": 1,
+          "relevance": 3,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0042",
+          "rank": 2,
+          "relevance": 3,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0043",
+          "rank": 3,
+          "relevance": 2,
+          "score": 60.0
+        },
+        {
+          "candidate_id": "CAND-0044",
+          "rank": 4,
+          "relevance": 2,
+          "score": 60.0
+        },
+        {
+          "candidate_id": "CAND-0045",
+          "rank": 5,
+          "relevance": 2,
+          "score": 60.0
+        },
+        {
+          "candidate_id": "CAND-0046",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0047",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0048",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0049",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0050",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-06": [
+        {
+          "candidate_id": "CAND-0051",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0052",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0053",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0054",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0055",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0056",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0057",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0058",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0059",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0060",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-07": [
+        {
+          "candidate_id": "CAND-0061",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0062",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0063",
+          "rank": 3,
+          "relevance": 2,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0064",
+          "rank": 4,
+          "relevance": 2,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0065",
+          "rank": 5,
+          "relevance": 2,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0066",
+          "rank": 6,
+          "relevance": 1,
+          "score": 40.0
+        },
+        {
+          "candidate_id": "CAND-0067",
+          "rank": 7,
+          "relevance": 1,
+          "score": 40.0
+        },
+        {
+          "candidate_id": "CAND-0068",
+          "rank": 8,
+          "relevance": 1,
+          "score": 40.0
+        },
+        {
+          "candidate_id": "CAND-0069",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0070",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-08": [
+        {
+          "candidate_id": "CAND-0071",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0072",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0073",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0074",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0075",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0076",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0077",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0078",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0079",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0080",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-09": [
+        {
+          "candidate_id": "CAND-0081",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0082",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0083",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0084",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0085",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0086",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0087",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0088",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0089",
+          "rank": 9,
+          "relevance": 0,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0090",
+          "rank": 10,
+          "relevance": 0,
+          "score": 20.0
+        }
+      ],
+      "JOB-10": [
+        {
+          "candidate_id": "CAND-0091",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0092",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0093",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0094",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0095",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0096",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0097",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0098",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0099",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0100",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ],
+      "JOB-11": [
+        {
+          "candidate_id": "CAND-0101",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0102",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0103",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0104",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0105",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0106",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0107",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0108",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0109",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0110",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ],
+      "JOB-12": [
+        {
+          "candidate_id": "CAND-0111",
+          "rank": 1,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0112",
+          "rank": 2,
+          "relevance": 3,
+          "score": 100.0
+        },
+        {
+          "candidate_id": "CAND-0113",
+          "rank": 3,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0114",
+          "rank": 4,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0115",
+          "rank": 5,
+          "relevance": 2,
+          "score": 80.0
+        },
+        {
+          "candidate_id": "CAND-0116",
+          "rank": 6,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0117",
+          "rank": 7,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0118",
+          "rank": 8,
+          "relevance": 1,
+          "score": 20.0
+        },
+        {
+          "candidate_id": "CAND-0119",
+          "rank": 9,
+          "relevance": 0,
+          "score": 0.0
+        },
+        {
+          "candidate_id": "CAND-0120",
+          "rank": 10,
+          "relevance": 0,
+          "score": 0.0
+        }
+      ]
+    }
+  },
+  "record_count": 120
+}
