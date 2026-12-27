@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 _BOUNDARY_LEFT = r"(?<![A-Za-z0-9_+#.])"
-_BOUNDARY_RIGHT = r"(?![A-Za-z0-9_+#.])"
+_BOUNDARY_RIGHT = r"(?![A-Za-z0-9_+#])"
 
 
 @dataclass(frozen=True)

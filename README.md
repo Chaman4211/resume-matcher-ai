@@ -1,12 +1,11 @@
-
 <div align="center">
 
 # Resume Matcher AI
 
 ### Intelligent Resume–Job Matching | Machine Learning | Data Engineering
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Turning+Resumes+Into+Structured+Data;Intelligent+Resume+%2B+Job+Matching;Skill+Extraction+%7C+Feature+Engineering;Building+Explainable+ML+Systems" alt="Animated typing banner" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning" alt="Animated typing banner" />
 </a>
 
 <br/>
@@ -19,7 +18,7 @@
 
 <br/><br/>
 
-[Overview](#-overview) · [Dataset](#-dataset) · [Architecture](#-architecture) · [Installation](#-getting-started) · [Testing](#-testing) · [Roadmap](#-development-roadmap)
+[Overview](#about-the-project) · [Dataset](#dataset) · [Architecture](#architecture) · [Matching Engine](#hybrid-matching-engine) · [Evaluation](#evaluation) · [Installation](#getting-started) · [Testing](#testing) · [Roadmap](#development-roadmap)
 
 </div>
 
@@ -29,9 +28,16 @@
 
 **Resume Matcher AI** is a machine learning project focused on understanding the relationship between candidate resumes and job descriptions.
 
-The goal is to develop an intelligent matching pipeline that processes unstructured resume information, extracts relevant skills, engineers meaningful features, and predicts how well a candidate aligns with a job opportunity.
+The objective is to develop an intelligent matching pipeline that processes unstructured resume information, extracts and normalizes relevant skills, engineers meaningful features, and estimates how well a candidate aligns with a job opportunity.
 
-The project combines practical data engineering with machine learning development, with an emphasis on reproducibility, explainability, data quality, and responsible AI.
+The project combines practical data engineering with machine learning development, emphasizing:
+
+- Reliable data processing and validation.
+- Resume skill extraction and normalization.
+- Candidate–job feature engineering.
+- Explainable matching scores.
+- Reproducible evaluation.
+- Responsible use of AI in recruitment.
 
 ### Key Objectives
 
@@ -39,9 +45,11 @@ The project combines practical data engineering with machine learning developmen
 - Extract and normalize technical and professional skills.
 - Engineer candidate–job matching features.
 - Develop machine learning models for fit classification.
-- Evaluate model performance using class-aware metrics.
+- Evaluate ranking and classification performance.
 - Investigate fairness and potential bias in recruitment predictions.
 - Expose matching functionality through a FastAPI backend.
+
+---
 
 ## Dataset
 
@@ -66,8 +74,8 @@ The primary data source contains resume–job-description pairs with three match
 | Label | Meaning |
 |---|---|
 | Good Fit | Strong alignment between resume and job requirements |
-| Potential Fit | Partial alignment with the job requirements |
-| No Fit | Limited alignment with the job requirements |
+| Potential Fit | Partial alignment with job requirements |
+| No Fit | Limited alignment with job requirements |
 
 #### Dataset Characteristics
 
@@ -81,17 +89,19 @@ The primary data source contains resume–job-description pairs with three match
 
 Transparency about the dataset is important:
 
-- The training data includes generated smart pairs derived from publicly sourced datasets.
-- The test examples are synthetically generated.
+- Training data includes generated smart pairs derived from publicly sourced datasets.
+- Test examples are synthetically generated.
 - Labels were produced using an AI model, not verified recruitment outcomes.
-- The training and test splits share some exact resume texts.
+- Training and testing splits share some exact resume texts.
 - The dataset does not specify a license in its Hugging Face metadata.
 
-For these reasons, model evaluation will consider possible data leakage, class imbalance, and limitations of AI-generated labels. The dataset should not be treated as evidence of actual hiring decisions. Original dataset licenses must be checked before redistribution or commercial use.
+Evaluation must therefore consider potential data leakage, class imbalance, and limitations of AI-generated labels.
+
+The dataset should not be treated as evidence of actual hiring decisions. Original dataset licenses must be checked before redistribution or commercial use.
 
 ### 2. Secondary Dataset — Deterministic Synthetic Generator
 
-A separate generator implements the internship's structured recruitment-data requirements.
+A separate generator implements structured recruitment-data requirements.
 
 <div align="center">
 
@@ -155,44 +165,46 @@ It supports:
 - Application timestamps spanning six months.
 - Deterministic JSONL serialization.
 
-Generate all three files:
+Generate the dataset:
 
 ```bash
 .venv/bin/python -m matcher.data_gen
 ```
+
+---
 
 ## Architecture
 
 The project is being developed in stages.
 
 ```text
-                 RESUME MATCHER AI
-                         |
-              +----------+----------+
-              |                     |
-        Resume Dataset         Job Dataset
-              |                     |
-              +----------+----------+
-                         |
-                 Data Processing
-                         |
-                Resume Parsing
-                         |
-                Skill Extraction
-                         |
-                Skill Normalization
-                         |
-              Feature Engineering
-                         |
-                Matching Engine
-                         |
-                ML Classification
-                         |
-                Model Evaluation
-                         |
-               Explainable Results
-                         |
-                  FastAPI API
+                  RESUME MATCHER AI
+                          |
+              +-----------+-----------+
+              |                       |
+        Resume Dataset           Job Dataset
+              |                       |
+              +-----------+-----------+
+                          |
+                  Data Processing
+                          |
+                    Resume Parsing
+                          |
+                   Skill Extraction
+                          |
+                  Skill Normalization
+                          |
+                 Feature Engineering
+                          |
+                  Hybrid Matching
+                          |
+                  ML Classification
+                          |
+                   Model Evaluation
+                          |
+                 Explainable Results
+                          |
+                     FastAPI API
 ```
 
 ### Skill Taxonomy and Normalization
@@ -230,38 +242,226 @@ print(result["matched_aliases"])
 ['C++', 'Docker', 'PostgreSQL', 'PyTorch', 'Python']
 ```
 
-The taxonomy is maintained in `data/taxonomy.json`.
+The taxonomy is maintained in:
 
-The extraction and normalization logic is implemented in:
+```text
+data/taxonomy.json
+```
+
+Implementation:
 
 ```text
 src/matcher/taxonomy/normalizer.py
 ```
 
-### Current Project Structure
+---
+
+## Hybrid Matching Engine
+
+The Week 3 matching implementation combines skill-based matching, text similarity, and experience alignment.
+
+Implementation:
+
+```text
+src/matcher/ranking/hybrid_matcher.py
+```
+
+Configuration:
+
+```text
+configs/hybrid_matcher.json
+```
+
+### Scoring Formula
+
+The final score uses four configurable components:
+
+\[
+S = (0.55M + 0.20P + 0.15T + 0.10E)\times100
+\]
+
+Where:
+
+| Component | Weight | Description |
+|---|---:|---|
+| Mandatory skill coverage | 0.55 | Coverage of required skills |
+| Preferred skill coverage | 0.20 | Coverage of preferred skills |
+| Text similarity | 0.15 | TF-IDF cosine similarity |
+| Experience alignment | 0.10 | Alignment with required experience |
+
+All component values are normalized between 0 and 1 before weighted aggregation.
+
+### Mandatory Skill Guardrail
+
+The matcher applies an additional constraint:
+
+- Minimum mandatory skill coverage: **50%**
+- If mandatory coverage is below 50%, the final score is capped at **55**.
+
+This prevents a high text-similarity or preferred-skill score from hiding insufficient mandatory skill coverage.
+
+### Explainability
+
+The matcher returns:
+
+- Final matching score.
+- Mandatory skill coverage.
+- Preferred skill coverage.
+- Text similarity.
+- Experience alignment.
+- Matched required skills.
+- Missing required skills.
+- Matched preferred skills.
+- Component score breakdown.
+
+The implementation also validates configuration values and matching inputs to prevent invalid scores and malformed data.
+
+---
+
+## Evaluation
+
+Evaluation is separated into two different objectives:
+
+1. Classification evaluation using the primary Hugging Face dataset.
+2. Ranking evaluation using a dedicated synthetic golden benchmark.
+
+### 1. Classification Evaluation
+
+Because the primary dataset has an imbalanced label distribution, evaluation will include:
+
+- Accuracy.
+- Precision.
+- Recall.
+- Macro F1-score.
+- Per-class performance.
+- Confusion matrix.
+- Leakage-aware validation.
+
+The objective is to evaluate how well the system distinguishes different fit categories rather than optimizing accuracy alone.
+
+### 2. Hybrid Ranking Benchmark — Week 3
+
+A dedicated synthetic benchmark compares the keyword baseline against the hybrid matching implementation.
+
+**Benchmark composition**
+
+| Property | Value |
+|---|---:|
+| Candidate–job pairs | 120 |
+| Job queries | 12 |
+| Role families | 4 |
+| Pairs per job | 10 |
+| Hard negatives | 24 |
+
+The benchmark covers:
+
+- AI/ML
+- Backend
+- Frontend
+- Data Engineering
+
+#### Ranking Results
+
+| Method | Precision@5 | NDCG@10 |
+|---|---:|---:|
+| Keyword baseline | 1.0000 | 1.0000 |
+| Hybrid matcher | 1.0000 | 0.9959 |
+| Hybrid − baseline | +0.0000 | -0.0041 |
+
+**Metric methodology**
+
+- Precision@5 treats relevance labels of 2 and 3 as relevant.
+- NDCG@10 uses graded relevance labels from 0 to 3.
+- NDCG gain is calculated as \(2^{relevance}-1\).
+- Both metrics are macro-averaged across 12 job queries.
+
+#### Results by Role Family
+
+| Role Family | Baseline NDCG@10 | Hybrid NDCG@10 |
+|---|---:|---:|
+| AI/ML | 1.0000 | 1.0000 |
+| Backend | 1.0000 | 1.0000 |
+| Data Engineering | 1.0000 | 1.0000 |
+| Frontend | 1.0000 | 0.9837 |
+
+#### Benchmark Limitations
+
+These results must be interpreted carefully:
+
+- Resumes and job descriptions are synthetic.
+- Relevance labels are rule-assigned, not independently human-reviewed.
+- Labels are primarily constructed from mandatory-skill coverage, which is also the keyword baseline signal.
+- This creates circularity and favors the keyword baseline by construction.
+- Hybrid ranking differences reflect the prescribed combination of features on constructed examples, not independently validated hiring quality.
+- Generic resume project statements do not establish independently verified project experience.
+- The benchmark does not establish real-world recruitment effectiveness.
+
+The results demonstrate the behavior of the implemented ranking methods on a controlled synthetic dataset. They should not be interpreted as evidence of actual hiring performance.
+
+#### Reproducing the Ranking Evaluation
+
+Build the benchmark:
+
+```bash
+.venv/bin/python scripts/build_golden_eval.py
+```
+
+Run the evaluation:
+
+```bash
+.venv/bin/python scripts/evaluate_hybrid_matcher.py
+```
+
+Detailed results:
+
+```text
+data/evaluation/
+├── golden_eval.jsonl
+├── golden_eval_metadata.json
+└── results.json
+```
+
+---
+
+## Current Project Structure
 
 ```text
 resume-matcher-ai/
+│
+├── configs/
+│   └── hybrid_matcher.json
+│
+├── data/
+│   ├── taxonomy.json
+│   ├── raw/
+│   ├── processed/
+│   ├── synthetic/
+│   └── evaluation/
+│       ├── golden_eval.jsonl
+│       ├── golden_eval_metadata.json
+│       └── results.json
+│
+├── scripts/
+│   ├── build_golden_eval.py
+│   └── evaluate_hybrid_matcher.py
 │
 ├── src/
 │   └── matcher/
 │       ├── __init__.py
 │       ├── dataset.py
 │       ├── data_gen.py
-│       └── taxonomy/
+│       ├── taxonomy/
+│       │   ├── __init__.py
+│       │   └── normalizer.py
+│       └── ranking/
 │           ├── __init__.py
-│           └── normalizer.py
+│           └── hybrid_matcher.py
 │
 ├── tests/
 │   ├── test_dataset.py
 │   ├── test_data_gen.py
-│   └── test_normalizer.py
-│
-├── data/
-│   ├── taxonomy.json
-│   ├── raw/
-│   ├── processed/
-│   └── synthetic/
+│   ├── test_normalizer.py
+│   └── test_hybrid_matcher.py
 │
 ├── models/
 ├── outputs/
@@ -274,7 +474,9 @@ resume-matcher-ai/
 └── README.md
 ```
 
-The `raw`, `processed`, and `synthetic` directories contain local data files and are excluded from Git where configured. The taxonomy JSON file is version-controlled.
+The `raw`, `processed`, and `synthetic` directories contain local data files and are excluded from Git where configured. The taxonomy and evaluation benchmark files are version-controlled.
+
+---
 
 ## Technology Stack
 
@@ -293,6 +495,7 @@ The `raw`, `processed`, and `synthetic` directories contain local data files and
 <img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square" />
+<img src="https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
 
 ### Backend and Testing
@@ -302,6 +505,8 @@ The `raw`, `processed`, and `synthetic` directories contain local data files and
 </div>
 
 Technologies are introduced as their corresponding project components are implemented.
+
+---
 
 ## Getting Started
 
@@ -339,7 +544,7 @@ python -m pip install -e .
 
 ### 4. Download the Primary Dataset
 
-Install the Hugging Face CLI if it is not already installed:
+Install the Hugging Face CLI:
 
 ```bash
 python -m pip install huggingface_hub
@@ -353,7 +558,7 @@ hf download med2425/resume-job-fit-merged-v1 \
   --local-dir data/raw/resume-job-fit-merged-v1
 ```
 
-### 5. Generate Synthetic Data
+### 5. Generate Synthetic Recruitment Data
 
 ```bash
 python -m matcher.data_gen
@@ -368,11 +573,21 @@ outcomes: 1200 records
 Dataset generation completed with seed=42.
 ```
 
-### 6. Run Tests
+### 6. Run the Tests
 
 ```bash
 python -m pytest -q
 ```
+
+### 7. Run the Hybrid Benchmark
+
+```bash
+python scripts/build_golden_eval.py
+
+python scripts/evaluate_hybrid_matcher.py
+```
+
+---
 
 ## Testing
 
@@ -398,32 +613,26 @@ Current test coverage includes:
 | False positives | Google, standalone Go, R inside React |
 | Duplicate handling | Unique canonical skills and matched aliases |
 | Input validation | Empty text and non-string input |
+| Hybrid matching | Weighted score calculation |
+| Guardrails | Mandatory skill coverage cap |
+| Component scores | Values bounded between 0 and 100 |
+| Configuration | Weight and guardrail validation |
+| Experience alignment | Valid and invalid experience inputs |
+| Explainability | Matched and missing skill reporting |
 
-**Current test result:**
+**Latest full test result:**
 
 ```text
-45 passed
+83 passed
 ```
 
-Run the full suite:
+Run the full test suite:
 
 ```bash
 .venv/bin/python -m pytest -v
 ```
 
-## Evaluation Strategy
-
-Because the primary dataset has an imbalanced label distribution, evaluation will include:
-
-- Accuracy
-- Precision
-- Recall
-- Macro F1-score
-- Per-class performance
-- Confusion matrix
-- Leakage-aware validation
-
-The objective is to evaluate how well the system distinguishes different fit categories, rather than optimizing accuracy alone.
+---
 
 ## Development Roadmap
 
@@ -431,12 +640,12 @@ The objective is to evaluate how well the system distinguishes different fit cat
 |---|---|---|
 | Week 1 | Project setup and skill data plan | Completed |
 | Week 2 | SQL features and resume parsing | Completed |
-| Week 3 | Matching engine and FastAPI backend | Planned |
+| Week 3 | Matching engine and FastAPI backend | In Progress |
 | Week 4 | Fairness checks and safe AI advice | Planned |
 | Week 5 | Quality tests, red-teaming and documentation | Planned |
 | Week 6 | Final release and walkthrough | Planned |
 
-### Planned Features
+### Implemented Features
 
 - [x] Python project structure and packaging
 - [x] Hugging Face dataset integration
@@ -449,12 +658,21 @@ The objective is to evaluate how well the system distinguishes different fit cat
 - [x] Punctuation-aware alias matching
 - [x] Normalizer edge-case tests
 - [x] SQL-based feature engineering
-- [ ] Hybrid matching algorithm
+- [x] Hybrid matching algorithm
+- [x] Configurable matching weights
+- [x] Mandatory skill coverage guardrail
+- [x] Explainable matching scores
+- [x] Synthetic ranking benchmark
+- [x] Precision@5 and NDCG@10 evaluation
+
+### Planned Features
+
 - [ ] ML-based fit classification
-- [ ] Explainable matching scores
 - [ ] Fairness and bias evaluation
 - [ ] FastAPI backend
 - [ ] Final evaluation and deployment
+
+---
 
 ## Responsible AI
 
@@ -462,13 +680,18 @@ Recruitment predictions can influence important opportunities.
 
 This project aims to develop matching assistance rather than an automated hiring authority.
 
-Future development will consider:
+Important considerations include:
 
 - Bias and fairness across candidate groups.
 - Explainability of matching results.
 - Limitations of training labels.
 - Data privacy and secure processing.
 - Human oversight in recruitment decisions.
+- Avoiding automated rejection based solely on matching scores.
+
+A matching score should support human review, not replace human judgment.
+
+---
 
 ## Author
 

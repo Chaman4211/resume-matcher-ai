@@ -1,0 +1,43 @@
+{
+  "dataset_name": "Resume Matcher Golden Ranking Benchmark",
+  "version": "1.0.0",
+  "dataset_type": "synthetic",
+  "label_provenance": "Deterministic labels assigned from explicitly defined synthetic candidate archetypes and role-specific skill requirements. Not human-reviewed hiring decisions.",
+  "record_count": 120,
+  "job_count": 12,
+  "role_families": [
+    "AI/ML",
+    "Backend",
+    "Frontend",
+    "Data Engineering"
+  ],
+  "pairs_per_job": 10,
+  "hard_negative_count": 24,
+  "relevance_distribution": {
+    "0": 24,
+    "1": 36,
+    "2": 36,
+    "3": 24
+  },
+  "precision_at_5": {
+    "relevant_label_threshold": 2,
+    "aggregation": "macro_average_across_jobs"
+  },
+  "ndcg_at_10": {
+    "relevance_labels": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "gain": "2^relevance - 1",
+    "aggregation": "macro_average_across_jobs"
+  },
+  "limitations": [
+    "Synthetic resumes and job descriptions.",
+    "Labels are rule-assigned, not independently human-reviewed.",
+    "Relevance labels are primarily constructed from mandatory-skill coverage, which is also the keyword baseline signal; this creates circularity and favors the baseline by construction.",
+    "Hybrid ranking differences reflect the prescribed combination of features on synthetic examples, not independently validated hiring quality.",
+    "Resume project statements are generic and do not establish independently verified project experience."
+  ]
+}
