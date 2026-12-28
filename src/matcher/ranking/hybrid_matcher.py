@@ -37,11 +37,16 @@ class HybridMatcher:
         "experience_alignment",
     }
 
-    def __init__(self, config_path: str | Path) -> None:
+    def __init__(
+        self,
+        config_path: str | Path,
+        similarity_vectorizer: TfidfVectorizer | None = None,
+    ) -> None:
         self.config_path = Path(config_path)
         self.config = self._load_config(self.config_path)
         self.weights = self.config["weights"]
         self.guardrails = self.config["guardrails"]
+        self.similarity_vectorizer = similarity_vectorizer
 
     @classmethod
     def _load_config(cls, path: Path) -> dict[str, Any]:
@@ -106,17 +111,25 @@ class HybridMatcher:
             return 1.0
         return len(required & available) / len(required)
 
-    @staticmethod
-    def _cosine_similarity(resume_text: str, job_description: str) -> float:
+    def _cosine_similarity(
+        self,
+        resume_text: str,
+        job_description: str,
+    ) -> float:
         if not resume_text.strip() or not job_description.strip():
             return 0.0
 
         try:
-            matrix = TfidfVectorizer(
-                sublinear_tf=True,
-                ngram_range=(1, 2),
-                stop_words="english",
-            ).fit_transform([resume_text, job_description])
+            if self.similarity_vectorizer is None:
+                matrix = TfidfVectorizer(
+                    sublinear_tf=True,
+                    ngram_range=(1, 2),
+                    stop_words="english",
+                ).fit_transform([resume_text, job_description])
+            else:
+                matrix = self.similarity_vectorizer.transform(
+                    [resume_text, job_description]
+                )
         except ValueError as exc:
             if "empty vocabulary" in str(exc).lower():
                 return 0.0

@@ -1,26 +1,26 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Resume Matcher AI
 
 ### Intelligent Resume–Job Matching | Machine Learning | Data Engineering
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning" alt="Animated typing banner" />
-</a>
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=2800\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning)" alt="Animated typing banner" />
+\</a>
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Chaman4211/resume-matcher-ai">
-  <img src="https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge&logo=gitbook&logoColor=white" />
+\<a href="[https://github.com/Chaman4211/resume-matcher-ai](https://github.com/Chaman4211/resume-matcher-ai)">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<img src="[https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge&logo=gitbook&logoColor=white](https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge\&logo=gitbook\&logoColor=white)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-[Overview](#about-the-project) · [Dataset](#dataset) · [Architecture](#architecture) · [Matching Engine](#hybrid-matching-engine) · [Evaluation](#evaluation) · [Installation](#getting-started) · [Testing](#testing) · [Roadmap](#development-roadmap)
+[Overview](#about-the-project) · [Dataset](#dataset) · [Architecture](#architecture) · [Matching Engine](#hybrid-matching-engine) · [Evaluation](#evaluation) · [FastAPI](#fastapi-backend) · [Installation](#getting-started) · [Testing](#testing) · [Roadmap](#development-roadmap)
 
-</div>
+\</div>
 
 ---
 
@@ -41,7 +41,7 @@ The project combines practical data engineering with machine learning developmen
 
 ### Key Objectives
 
-- Build reliable resume and job-description data pipelines.
+- Build reliable data processing pipelines for resumes and job descriptions.
 - Extract and normalize technical and professional skills.
 - Engineer candidate–job matching features.
 - Develop machine learning models for fit classification.
@@ -59,23 +59,23 @@ The project combines practical data engineering with machine learning developmen
 
 The primary data source contains resume–job-description pairs with three matching categories.
 
-<div align="center">
+\<div align="center">
 
-| Dataset Split | Records |
-|:---:|---:|
-| Training | **80,017** |
-| Testing | **13,716** |
-| **Total** | **93,733** |
+| Dataset Split |    Records |
+| :-----------: | ---------: |
+|    Training   | **80,017** |
+|    Testing    | **13,716** |
+|   **Total**   | **93,733** |
 
-</div>
+\</div>
 
 #### Classification Labels
 
-| Label | Meaning |
-|---|---|
-| Good Fit | Strong alignment between resume and job requirements |
-| Potential Fit | Partial alignment with job requirements |
-| No Fit | Limited alignment with job requirements |
+| Label         | Meaning                                              |
+| ------------- | ---------------------------------------------------- |
+| Good Fit      | Strong alignment between resume and job requirements |
+| Potential Fit | Partial alignment with job requirements              |
+| No Fit        | Limited alignment with job requirements              |
 
 #### Dataset Characteristics
 
@@ -103,15 +103,15 @@ The dataset should not be treated as evidence of actual hiring decisions. Origin
 
 A separate generator implements structured recruitment-data requirements.
 
-<div align="center">
+\<div align="center">
 
-| Entity | Generated Records |
-|:---:|---:|
-| Candidate Profiles | **300** |
-| Job Postings | **60** |
-| Application Outcomes | **1,200** |
+|        Entity        | Generated Records |
+| :------------------: | ----------------: |
+|  Candidate Profiles  |           **300** |
+|     Job Postings     |            **60** |
+| Application Outcomes |         **1,200** |
 
-</div>
+\</div>
 
 Generated files:
 
@@ -204,7 +204,7 @@ The project is being developed in stages.
                           |
                  Explainable Results
                           |
-                     FastAPI API
+                    FastAPI API
 ```
 
 ### Skill Taxonomy and Normalization
@@ -276,18 +276,18 @@ configs/hybrid_matcher.json
 
 The final score uses four configurable components:
 
-\[
+[
 S = (0.55M + 0.20P + 0.15T + 0.10E)\times100
-\]
+]
 
 Where:
 
-| Component | Weight | Description |
-|---|---:|---|
-| Mandatory skill coverage | 0.55 | Coverage of required skills |
-| Preferred skill coverage | 0.20 | Coverage of preferred skills |
-| Text similarity | 0.15 | TF-IDF cosine similarity |
-| Experience alignment | 0.10 | Alignment with required experience |
+| Component                | Weight | Description                        |
+| ------------------------ | -----: | ---------------------------------- |
+| Mandatory skill coverage |   0.55 | Coverage of required skills        |
+| Preferred skill coverage |   0.20 | Coverage of preferred skills       |
+| Text similarity          |   0.15 | TF-IDF cosine similarity           |
+| Experience alignment     |   0.10 | Alignment with required experience |
 
 All component values are normalized between 0 and 1 before weighted aggregation.
 
@@ -345,13 +345,13 @@ A dedicated synthetic benchmark compares the keyword baseline against the hybrid
 
 **Benchmark composition**
 
-| Property | Value |
-|---|---:|
-| Candidate–job pairs | 120 |
-| Job queries | 12 |
-| Role families | 4 |
-| Pairs per job | 10 |
-| Hard negatives | 24 |
+| Property            | Value |
+| ------------------- | ----: |
+| Candidate–job pairs |   120 |
+| Job queries         |    12 |
+| Role families       |     4 |
+| Pairs per job       |    10 |
+| Hard negatives      |    24 |
 
 The benchmark covers:
 
@@ -362,27 +362,27 @@ The benchmark covers:
 
 #### Ranking Results
 
-| Method | Precision@5 | NDCG@10 |
-|---|---:|---:|
-| Keyword baseline | 1.0000 | 1.0000 |
-| Hybrid matcher | 1.0000 | 0.9959 |
-| Hybrid − baseline | +0.0000 | -0.0041 |
+| Method            | Precision\@5 | NDCG\@10 |
+| ----------------- | -----------: | -------: |
+| Keyword baseline  |       1.0000 |   1.0000 |
+| Hybrid matcher    |       1.0000 |   0.9959 |
+| Hybrid − baseline |      +0.0000 |  -0.0041 |
 
 **Metric methodology**
 
-- Precision@5 treats relevance labels of 2 and 3 as relevant.
-- NDCG@10 uses graded relevance labels from 0 to 3.
-- NDCG gain is calculated as \(2^{relevance}-1\).
+- Precision\@5 treats relevance labels of 2 and 3 as relevant.
+- NDCG\@10 uses graded relevance labels from 0 to 3.
+- NDCG gain is calculated as (2^{relevance}-1).
 - Both metrics are macro-averaged across 12 job queries.
 
 #### Results by Role Family
 
-| Role Family | Baseline NDCG@10 | Hybrid NDCG@10 |
-|---|---:|---:|
-| AI/ML | 1.0000 | 1.0000 |
-| Backend | 1.0000 | 1.0000 |
-| Data Engineering | 1.0000 | 1.0000 |
-| Frontend | 1.0000 | 0.9837 |
+| Role Family      | Baseline NDCG\@10 | Hybrid NDCG\@10 |
+| ---------------- | ----------------: | --------------: |
+| AI/ML            |            1.0000 |          1.0000 |
+| Backend          |            1.0000 |          1.0000 |
+| Data Engineering |            1.0000 |          1.0000 |
+| Frontend         |            1.0000 |          0.9837 |
 
 #### Benchmark Limitations
 
@@ -423,6 +423,183 @@ data/evaluation/
 
 ---
 
+## FastAPI Backend
+
+The project exposes the hybrid matching engine through a REST API built with **FastAPI** and **Pydantic v2**.
+
+### API Features
+
+- REST endpoint for resume-to-job matching.
+- Pydantic request and response validation.
+- HTTP 422 responses for invalid input.
+- Resume text size validation.
+- Combined required and preferred skill limit.
+- Unique request IDs.
+- Matching score and latency in the response.
+- Health-check endpoint.
+- Interactive Swagger documentation.
+- Application lifespan initialization for reusable resources.
+- Reused TF-IDF vectorizer rather than fitting a new vectorizer for every API request.
+
+### API Implementation
+
+```text
+src/matcher/api/
+├── __init__.py
+└── main.py
+```
+
+API tests:
+
+```text
+tests/test_api.py
+```
+
+### Run the API
+
+Start the development server from the repository root:
+
+```bash
+.venv/bin/uvicorn matcher.api.main:app --reload
+```
+
+The service runs locally at:
+
+```text
+http://127.0.0.1:8000
+```
+
+### Available Endpoints
+
+| Endpoint        | Method | Purpose                                |
+| --------------- | ------ | -------------------------------------- |
+| `/healthz`      | GET    | Check service health and model version |
+| `/api/v1/match` | POST   | Match a candidate resume against a job |
+| `/docs`         | GET    | Interactive Swagger API documentation  |
+
+Open Swagger UI:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Health Check
+
+Request:
+
+```bash
+curl http://127.0.0.1:8000/healthz
+```
+
+Example response:
+
+```json
+{
+  "status": "ok",
+  "model_version": "hybrid-v1.0"
+}
+```
+
+### Match Request
+
+Send a JSON request to `/api/v1/match`:
+
+```json
+{
+  "candidate_resume": "Software engineering graduate with Python, SQL, FastAPI, Git, Docker, and pytest experience.",
+  "candidate_years_exp": 1.5,
+  "job_title": "Junior AI Engineer",
+  "required_skills": ["python", "fastapi", "sql", "docker"],
+  "preferred_skills": ["pytest", "redis"]
+}
+```
+
+Example using curl:
+
+```bash
+curl -X POST "http://127.0.0.1:8000/api/v1/match" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "candidate_resume": "Software engineering graduate with Python, SQL, FastAPI, Git, Docker, and pytest experience.",
+    "candidate_years_exp": 1.5,
+    "job_title": "Junior AI Engineer",
+    "required_skills": ["python", "fastapi", "sql", "docker"],
+    "preferred_skills": ["pytest", "redis"]
+  }'
+```
+
+### Match Response
+
+The response includes the matching score, required skills found or missing, model version, processing latency, and a unique request ID.
+
+Illustrative response format:
+
+```json
+{
+  "score": 76.4,
+  "matched_required": ["fastapi", "python", "sql"],
+  "missing_required": ["docker"],
+  "model_version": "hybrid-v1.0",
+  "latency_ms": 11.2,
+  "request_id": "req_8f2a1c"
+}
+```
+
+The score and latency shown above are illustrative. Actual values depend on the input and runtime.
+
+### Request Validation
+
+The API uses Pydantic v2 to validate incoming requests.
+
+| Validation                             | Limit or behavior           |
+| -------------------------------------- | --------------------------- |
+| Resume text                            | Maximum 50 KiB in UTF-8     |
+| Combined required and preferred skills | Maximum 100 entries         |
+| Candidate experience                   | Finite, non-negative number |
+| Job title                              | Required, non-blank         |
+| Skill names                            | Required, non-blank strings |
+| Unexpected fields                      | Rejected                    |
+| Invalid payload                        | HTTP 422                    |
+
+### Model Initialization and Resource Reuse
+
+The FastAPI lifespan handler initializes the matching resources when the application starts.
+
+- The skill taxonomy is initialized during startup.
+- The TF-IDF vocabulary is fitted from taxonomy aliases.
+- The hybrid matcher is initialized once.
+- The same TF-IDF vectorizer is reused across API requests.
+- The matcher is not reconstructed or refitted for each request.
+
+This avoids unnecessary repeated initialization during normal request processing.
+
+### Current API Input Limitation
+
+The current request schema does not include a full job description or a required-years-of-experience field.
+
+Instead:
+
+- The job text is constructed from the job title and required/preferred skills.
+- The matcher currently receives `required_years=0.0`.
+
+Therefore, the API's experience component does not represent comparison against a job-specific experience requirement. This limitation should be addressed when the API request schema is extended.
+
+### Run API Tests
+
+Run the API-specific tests:
+
+```bash
+.venv/bin/python -m pytest tests/test_api.py -q
+```
+
+Run the complete test suite:
+
+```bash
+.venv/bin/python -m pytest -q
+```
+
+---
+
 ## Current Project Structure
 
 ```text
@@ -450,6 +627,9 @@ resume-matcher-ai/
 │       ├── __init__.py
 │       ├── dataset.py
 │       ├── data_gen.py
+│       ├── api/
+│       │   ├── __init__.py
+│       │   └── main.py
 │       ├── taxonomy/
 │       │   ├── __init__.py
 │       │   └── normalizer.py
@@ -461,7 +641,8 @@ resume-matcher-ai/
 │   ├── test_dataset.py
 │   ├── test_data_gen.py
 │   ├── test_normalizer.py
-│   └── test_hybrid_matcher.py
+│   ├── test_hybrid_matcher.py
+│   └── test_api.py
 │
 ├── models/
 ├── outputs/
@@ -480,29 +661,29 @@ The `raw`, `processed`, and `synthetic` directories contain local data files and
 
 ## Technology Stack
 
-<div align="center">
+\<div align="center">
 
 ### Core Development
 
-<img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode" />
+\<img src="[https://skillicons.dev/icons?i=python,git,github,linux,vscode](https://skillicons.dev/icons?i=python,git,github,linux,vscode)" />
 
 ### Data Engineering and Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
 
-<br/>
+\<br/>
 
-<img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square" />
-<img src="https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+\<img src="[https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square](https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" />
 
 ### Backend and Testing
 
-<img src="https://skillicons.dev/icons?i=fastapi,pytest,docker" />
+\<img src="[https://skillicons.dev/icons?i=fastapi,pytest,docker](https://skillicons.dev/icons?i=fastapi,pytest,docker)" />
 
-</div>
+\</div>
 
 Technologies are introduced as their corresponding project components are implemented.
 
@@ -536,15 +717,26 @@ python -m pip install --upgrade pip
 
 ### 3. Install Dependencies
 
-```bash
-python -m pip install -r requirements.txt
+Install the project and its development dependencies:
 
-python -m pip install -e .
+```bash
+python -m pip install -e ".[dev]"
 ```
+
+This installs the project dependencies, including:
+
+- Pandas
+- PyArrow
+- Scikit-learn
+- FastAPI
+- Pydantic v2
+- Uvicorn
+- Pytest
+- HTTPX
 
 ### 4. Download the Primary Dataset
 
-Install the Hugging Face CLI:
+Install the Hugging Face CLI if it is not already installed:
 
 ```bash
 python -m pip install huggingface_hub
@@ -587,6 +779,18 @@ python scripts/build_golden_eval.py
 python scripts/evaluate_hybrid_matcher.py
 ```
 
+### 8. Start the FastAPI Backend
+
+```bash
+uvicorn matcher.api.main:app --reload
+```
+
+Open the API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
 ---
 
 ## Testing
@@ -595,55 +799,67 @@ Testing is an important part of the development process.
 
 Current test coverage includes:
 
-| Test Area | Validation |
-|---|---|
-| Dataset schema | Required columns |
-| Missing values | Null validation |
-| Labels | Supported classification labels |
-| Preprocessing | Text cleaning and feature generation |
-| Parquet loading | Train/test split loading |
-| Reproducibility | Identical generation with seed 42 |
-| Record counts | 300 candidates, 60 jobs, 1,200 outcomes |
-| Relationships | Valid candidate/job references |
-| Timestamps | Six-month application date coverage |
-| JSONL output | Byte-identical repeated generation |
-| Skill taxonomy | Canonical skill and alias counts |
-| Alias matching | Case-insensitive and punctuation-aware matching |
-| Overlapping aliases | Longest matching alias takes priority |
-| False positives | Google, standalone Go, R inside React |
-| Duplicate handling | Unique canonical skills and matched aliases |
-| Input validation | Empty text and non-string input |
-| Hybrid matching | Weighted score calculation |
-| Guardrails | Mandatory skill coverage cap |
-| Component scores | Values bounded between 0 and 100 |
-| Configuration | Weight and guardrail validation |
-| Experience alignment | Valid and invalid experience inputs |
-| Explainability | Matched and missing skill reporting |
+| Test Area            | Validation                                         |
+| -------------------- | -------------------------------------------------- |
+| Dataset schema       | Required columns                                   |
+| Missing values       | Null validation                                    |
+| Labels               | Supported classification labels                    |
+| Preprocessing        | Text cleaning and feature generation               |
+| Parquet loading      | Train/test split loading                           |
+| Reproducibility      | Identical generation with seed 42                  |
+| Record counts        | 300 candidates, 60 jobs, 1,200 outcomes            |
+| Relationships        | Valid candidate/job references                     |
+| Timestamps           | Six-month application date coverage                |
+| JSONL output         | Byte-identical repeated generation                 |
+| Skill taxonomy       | Canonical skill and alias counts                   |
+| Alias matching       | Case-insensitive and punctuation-aware matching    |
+| Overlapping aliases  | Longest matching alias takes priority              |
+| False positives      | Google, standalone Go, R inside React              |
+| Duplicate handling   | Unique canonical skills and matched aliases        |
+| Input validation     | Empty text and non-string input                    |
+| Hybrid matching      | Weighted score calculation                         |
+| Guardrails           | Mandatory skill coverage cap                       |
+| Component scores     | Values bounded between 0 and 100                   |
+| Configuration        | Weight and guardrail validation                    |
+| Experience alignment | Valid and invalid experience inputs                |
+| Explainability       | Matched and missing skill reporting                |
+| API health           | Health status and model version                    |
+| API matching         | Valid resume-to-job matching response              |
+| API validation       | Invalid types, blank values, and unexpected fields |
+| Resume size          | Rejection of text exceeding 50 KiB                 |
+| Skill limit          | Rejection of more than 100 combined skills         |
+| Missing skills       | Reporting of unmatched mandatory skills            |
 
 **Latest full test result:**
 
 ```text
-83 passed
+97 passed
 ```
 
-Run the full test suite:
+Run the complete test suite:
 
 ```bash
-.venv/bin/python -m pytest -v
+.venv/bin/python -m pytest -q
+```
+
+Run API-specific tests:
+
+```bash
+.venv/bin/python -m pytest tests/test_api.py -q
 ```
 
 ---
 
 ## Development Roadmap
 
-| Module | Development Focus | Status |
-|---|---|---|
-| Week 1 | Project setup and skill data plan | Completed |
-| Week 2 | SQL features and resume parsing | Completed |
-| Week 3 | Matching engine and FastAPI backend | In Progress |
-| Week 4 | Fairness checks and safe AI advice | Planned |
-| Week 5 | Quality tests, red-teaming and documentation | Planned |
-| Week 6 | Final release and walkthrough | Planned |
+| Module | Development Focus                            | Status      |
+| ------ | -------------------------------------------- | ----------- |
+| Week 1 | Project setup and skill data plan            | Completed   |
+| Week 2 | SQL features and resume parsing              | Completed   |
+| Week 3 | Matching engine and FastAPI backend          | In Progress |
+| Week 4 | Fairness checks and safe AI advice           | Planned     |
+| Week 5 | Quality tests, red-teaming and documentation | Planned     |
+| Week 6 | Final release and walkthrough                | Planned     |
 
 ### Implemented Features
 
@@ -663,13 +879,18 @@ Run the full test suite:
 - [x] Mandatory skill coverage guardrail
 - [x] Explainable matching scores
 - [x] Synthetic ranking benchmark
-- [x] Precision@5 and NDCG@10 evaluation
+- [x] Precision\@5 and NDCG\@10 evaluation
+- [x] FastAPI matching endpoint
+- [x] FastAPI health endpoint
+- [x] Pydantic v2 request validation
+- [x] Reusable TF-IDF vectorizer initialization
+- [x] API automated tests
 
 ### Planned Features
 
 - [ ] ML-based fit classification
 - [ ] Fairness and bias evaluation
-- [ ] FastAPI backend
+- [ ] Extend API with full job descriptions and required experience
 - [ ] Final evaluation and deployment
 
 ---
@@ -695,28 +916,24 @@ A matching score should support human review, not replace human judgment.
 
 ## Author
 
-<div align="center">
+\<div align="center">
 
 ### Chaman Afzaal
 
 **Software Engineering Graduate | Data Engineer | AI/ML**
 
-<a href="https://github.com/Chaman4211">
-  <img src="https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<a href="[https://github.com/Chaman4211](https://github.com/Chaman4211)">   \<img src="[https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-<a href="https://github.com/Chaman4211/resume-matcher-ai">
-  <img src="https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<a href="[https://github.com/Chaman4211/resume-matcher-ai](https://github.com/Chaman4211/resume-matcher-ai)">   \<img src="[https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### Building reliable data pipelines and practical machine learning systems.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:7C3AED,100:06B6D4\&height=120\&section=footer)" width="100%" />
 
-</div>
+\</div>
