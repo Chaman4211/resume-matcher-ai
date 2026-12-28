@@ -856,7 +856,7 @@ Run API-specific tests:
 | ------ | -------------------------------------------- | ----------- |
 | Week 1 | Project setup and skill data plan            | Completed   |
 | Week 2 | SQL features and resume parsing              | Completed   |
-| Week 3 | Matching engine and FastAPI backend          | In Progress |
+| Week 3 | Matching engine and FastAPI backend          | Completed   |
 | Week 4 | Fairness checks and safe AI advice           | Planned     |
 | Week 5 | Quality tests, red-teaming and documentation | Planned     |
 | Week 6 | Final release and walkthrough                | Planned     |
