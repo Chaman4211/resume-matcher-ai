@@ -1,26 +1,26 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Resume Matcher AI
 
 ### Intelligent Resume–Job Matching | Machine Learning | Data Engineering
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=2800\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning)" alt="Animated typing banner" />
-\</a>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Resumes+Into+Structured+Data;Extracting+Skills+With+NLP;Building+Explainable+Matching+Systems;Combining+Data+Engineering+%26+Machine+Learning" alt="Animated typing banner" />
+</a>
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/Chaman4211/resume-matcher-ai](https://github.com/Chaman4211/resume-matcher-ai)">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<img src="[https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge&logo=gitbook&logoColor=white](https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge\&logo=gitbook\&logoColor=white)" />
+<a href="https://github.com/Chaman4211/resume-matcher-ai">
+  <img src="https://img.shields.io/badge/Project-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge&logo=gitbook&logoColor=white" />
 
-\<br/>\<br/>
+<br/><br/>
 
 [Overview](#about-the-project) · [Dataset](#dataset) · [Architecture](#architecture) · [Matching Engine](#hybrid-matching-engine) · [Evaluation](#evaluation) · [FastAPI](#fastapi-backend) · [Installation](#getting-started) · [Testing](#testing) · [Roadmap](#development-roadmap)
 
-\</div>
+</div>
 
 ---
 
@@ -59,7 +59,7 @@ The project combines practical data engineering with machine learning developmen
 
 The primary data source contains resume–job-description pairs with three matching categories.
 
-\<div align="center">
+<div align="center">
 
 | Dataset Split |    Records |
 | :-----------: | ---------: |
@@ -67,7 +67,7 @@ The primary data source contains resume–job-description pairs with three match
 |    Testing    | **13,716** |
 |   **Total**   | **93,733** |
 
-\</div>
+</div>
 
 #### Classification Labels
 
@@ -103,7 +103,7 @@ The dataset should not be treated as evidence of actual hiring decisions. Origin
 
 A separate generator implements structured recruitment-data requirements.
 
-\<div align="center">
+<div align="center">
 
 |        Entity        | Generated Records |
 | :------------------: | ----------------: |
@@ -111,7 +111,7 @@ A separate generator implements structured recruitment-data requirements.
 |     Job Postings     |            **60** |
 | Application Outcomes |         **1,200** |
 
-\</div>
+</div>
 
 Generated files:
 
@@ -661,29 +661,29 @@ The `raw`, `processed`, and `synthetic` directories contain local data files and
 
 ## Technology Stack
 
-\<div align="center">
+<div align="center">
 
 ### Core Development
 
-\<img src="[https://skillicons.dev/icons?i=python,git,github,linux,vscode](https://skillicons.dev/icons?i=python,git,github,linux,vscode)" />
+<img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode" />
 
 ### Data Engineering and Machine Learning
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square](https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" />
+<img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/PyArrow-Parquet%20Processing-EF7B25?style=flat-square" />
+<img src="https://img.shields.io/badge/Scikit--learn-TF--IDF%20Similarity-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
 
 ### Backend and Testing
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,pytest,docker](https://skillicons.dev/icons?i=fastapi,pytest,docker)" />
+<img src="https://skillicons.dev/icons?i=fastapi,pytest,docker" />
 
-\</div>
+</div>
 
 Technologies are introduced as their corresponding project components are implemented.
 
@@ -916,24 +916,24 @@ A matching score should support human review, not replace human judgment.
 
 ## Author
 
-\<div align="center">
+<div align="center">
 
 ### Chaman Afzaal
 
 **Software Engineering Graduate | Data Engineer | AI/ML**
 
-\<a href="[https://github.com/Chaman4211](https://github.com/Chaman4211)">   \<img src="[https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Chaman4211">   <img src="https://img.shields.io/badge/GitHub-Chaman4211-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-\<a href="[https://github.com/Chaman4211/resume-matcher-ai](https://github.com/Chaman4211/resume-matcher-ai)">   \<img src="[https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Chaman4211/resume-matcher-ai">   <img src="https://img.shields.io/badge/Repository-Resume%20Matcher%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Building reliable data pipelines and practical machine learning systems.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:7C3AED,100:06B6D4\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%" />
 
-\</div>
+</div>
